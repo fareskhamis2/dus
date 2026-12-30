@@ -7,4 +7,4 @@ export const firebaseConfig = {
   messagingSenderId: "475554556293",
   appId: "1:475554556293:web:4ed8b01e1a256cb90cfcec"
 };
-export const ALLOWED_EMAILS = ["fares.khamis2@gmail.com"];
+export const ALLOWED_EMAILS = ["fares.khamis2@gmail.com", "fares.khamis0@gmail.com"];
